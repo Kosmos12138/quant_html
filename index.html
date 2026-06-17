@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人量化策略合集 | 聚宽回测项目</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", Arial, sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+            font-size: 28px;
+        }
+        .desc {
+            color: #94a3b8;
+            font-size: 16px;
+        }
+        /* 策略卡片样式 */
+        .strategy-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 24px;
+        }
+        .card {
+            background: #1e293b;
+            border-radius: 12px;
+            padding: 24px;
+            border: 1px solid #334155;
+            transition: all 0.2s ease;
+        }
+        .card:hover {
+            border-color: #38bdf8;
+            transform: translateY(-4px);
+        }
+        .card h3 {
+            color: #f1f5f9;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .meta {
+            font-size: 13px;
+            color: #94a3b8;
+            margin-bottom: 16px;
+        }
+        .jump-btn {
+            display: inline-block;
+            padding: 9px 18px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+        .jump-btn:hover {
+            background: #0369a1;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>个人7套量化回测策略合集</h1>
+        <p class="desc">基于Python | 聚宽社区公开策略，点击卡片跳转查看完整回测、源码与数据</p>
+    </div>
+
+    <div class="strategy-list">
+        <!-- 1 -->
+        <div class="card">
+            <h3>基于DeepSeek的LLM选股ETF轮动策略</h3>
+            <a href="https://www.joinquant.com/view/community/detail/dd19c367be94830b9a9dc4d6e98689e6" target="_blank" class="jump-btn">查看完整策略</a>
+        </div>
+
+        <!-- 2 -->
+        <div class="card">
+            <h3>短线注意力因子和情绪因子的多因子策略</h3>
+            <a href="https://www.joinquant.com/view/community/detail/f0cda2fbee45bac7c56896cd5a5933f8" target="_blank" class="jump-btn">查看完整策略</a>
+        </div>
+
+        <!-- 3（原代码缺失card外层，已补） -->
+        <div class="card">
+            <h3>期货多因子CTA策略</h3>
+            <a href="https://www.joinquant.com/view/community/detail/a4e20f1f879bd93ac7e4f29cde874110" target="_blank" class="jump-btn">查看完整策略</a>
+        </div>
+
+        <!-- 4 -->
+        <div class="card">
+            <h3>节日效应量化策略</h3>
+            <a href="https://www.joinquant.com/view/community/detail/63cf20849dbd905c81b5ad92c90d7387" target="_blank" class="jump-btn">查看完整策略</a>
+        </div>
+
+        <!-- 5（原代码缺失card外层，已补） -->
+        <div class="card">
+            <h3>ML回归预测 or 分类预测？</h3>
+            <a href="https://www.joinquant.com/view/community/detail/e23487660880e74f9dea847a4f827e8a" target="_blank" class="jump-btn">查看完整策略</a>
+        </div>
+
+        <!-- 6 -->
+        <div class="card">
+            <h3>横截面拥挤度策略</h3>
+            <a href="https://www.joinquant.com/view/community/detail/a32c0c132c2c9cd294286d5b5e1db2c4" target="_blank" class="jump-btn">查看完整策略</a>
+        </div>
+
+        <!-- 7（原代码缺失card外层，已补） -->
+        <div class="card">
+            <h3>101alpha偏反转型量化策略</h3>
+            <a href="https://www.joinquant.com/view/community/detail/3ee3b52d885a58a06a8ed30584fafe40" target="_blank" class="jump-btn">查看完整策略</a>
+        </div>
+
+        <!-- 8 -->
+        <div class="card">
+            <h3>基本面和3T动量因子策略</h3>
+            <a href="https://www.joinquant.com/view/community/detail/07c9a69ec4aa2711f26151045599de52" target="_blank" class="jump-btn">查看完整策略</a>
+        </div>
+    </div>
+</body>
+</html>
